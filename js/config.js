@@ -5,5 +5,5 @@
 window.FLORIDA = {
   nombre: "FLORIDA",
   supabaseUrl: "https://sueumjrcfmpzsdgaubzc.supabase.co",
-  supabaseKey: "sb_publishable_0YbvpfJz-DnmdnD5L0Yo3A_DxlVXN2E"
+  supabaseKey: ""  // edición especial: solo lectura, sin buzón ni comentarios (no comparte nada con el diario oficial)
 };
